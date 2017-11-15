@@ -1,4 +1,5 @@
 # **GoogleChromes**
+`
 1.sudo apt-get install libxss1 libappindicator1 libindicator7
 2.wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 
@@ -17,3 +18,4 @@
 5.sudo mv -f chromedriver /usr/local/share/chromedriver
 6.sudo ln -s /usr/local/share/chromedriver /usr/local/bin/chromedriver
 7.sudo ln -s /usr/local/share/chromedriver /usr/bin/chromedriver
+`
