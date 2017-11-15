@@ -1,18 +1,19 @@
-# GoogleChromesudo 
-* apt-get install libxss1 libappindicator1 libindicator7
-*wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+# **GoogleChromes**
+1.sudo apt-get install libxss1 libappindicator1 libindicator7
+2.wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 
-*sudo dpkg -i google-chrome*.deb
-*sudo apt-get install -f
+3.sudo dpkg -i google-chrome*.deb
+4.sudo apt-get install -f
 
-#Chrome hendlessly
-*sudo apt-get install xv
+#**Chrome hendlessly**
+1.sudo apt-get install xv
 
-#Chromedriver
-*sudo apt-get install unzip
-*wget -N http://chromedriver.storage.googleapis.com/2.26/chromedriver_linux64.zip
-*unzip chromedriver_linux64.zip
-*chmod +x chromedriver
-*sudo mv -f chromedriver /usr/local/share/chromedriver
-*sudo ln -s /usr/local/share/chromedriver /usr/local/bin/chromedriver
-*sudo ln -s /usr/local/share/chromedriver /usr/bin/chromedriver
+#**Chromedriver**
+
+1.sudo apt-get install unzip
+2.wget -N http://chromedriver.storage.googleapis.com/2.26/chromedriver_linux64.zip
+3.unzip chromedriver_linux64.zip
+4.chmod +x chromedriver
+5.sudo mv -f chromedriver /usr/local/share/chromedriver
+6.sudo ln -s /usr/local/share/chromedriver /usr/local/bin/chromedriver
+7.sudo ln -s /usr/local/share/chromedriver /usr/bin/chromedriver
